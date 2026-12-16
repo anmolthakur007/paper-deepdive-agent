@@ -1,0 +1,23 @@
+# Secrets & Environment
+.env
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Local Vector Store & Model Caches
+qdrant_db/
+fastembed_cache/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
